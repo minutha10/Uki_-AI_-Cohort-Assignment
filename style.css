@@ -498,6 +498,250 @@ body {
     color: #ff7821;
 }
 
+.ritual-showcase {
+    min-height: 340px;
+    display: grid;
+    grid-template-columns: 32% 36% 32%;
+}
+
+.ritual-citrus-panel {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    background: #edf2f2;
+}
+
+.citrus-round {
+    position: absolute;
+    width: 126px;
+    aspect-ratio: 1;
+    border: 5px solid #ff8f35;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, #fff4dc 0 5%, transparent 6%),
+        repeating-conic-gradient(#ff9a3e 0deg 2deg, #fff2dd 2deg 4deg, #ff9a3e 4deg 28deg);
+    box-shadow: 8px 11px 20px rgba(110, 102, 91, 0.12);
+}
+
+.citrus-round::after {
+    position: absolute;
+    inset: 9px;
+    border: 2px solid rgba(255, 246, 224, 0.9);
+    border-radius: 50%;
+    content: "";
+}
+
+.citrus-round-back {
+    top: 42px;
+    left: 32%;
+}
+
+.citrus-round-front {
+    top: 85px;
+    left: 13%;
+    width: 108px;
+}
+
+.citrus-wedge {
+    position: absolute;
+    top: 155px;
+    left: 31%;
+    width: 125px;
+    height: 74px;
+    border: 4px solid #ff8f35;
+    border-top: 0;
+    border-radius: 0 0 100% 100%;
+    background: repeating-conic-gradient(from 180deg at 50% 0, #fff2dd 0deg 2deg, #ff9a3e 2deg 22deg);
+    filter: drop-shadow(7px 10px 8px rgba(110, 102, 91, 0.12));
+    transform: rotate(27deg);
+}
+
+.ritual-ceramic {
+    position: absolute;
+    bottom: 47px;
+    left: 13%;
+    width: 74px;
+    height: 70px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff 0 12%, #f5f4f1 45%, #e1dfdc 100%);
+    box-shadow: 26px 17px 22px rgba(110, 102, 91, 0.16);
+}
+
+.ritual-details {
+    min-height: 340px;
+    padding: 34px 36px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.ritual-details h2,
+.fresh-picks-panel h2 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.ritual-details h2 {
+    color: #ff7821;
+}
+
+.ritual-details > p {
+    margin: 34px 0 28px;
+    color: #8d8782;
+    font-size: 14px;
+}
+
+.ritual-products {
+    width: 100%;
+    min-height: 136px;
+    padding: 22px 18px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 42px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.ritual-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: #8d8782;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.product-cup {
+    width: 36px;
+    height: 45px;
+    border-radius: 7px;
+    background: linear-gradient(90deg, #e8e4e0, #f1eeeb);
+}
+
+.product-dish {
+    width: 76px;
+    height: 31px;
+    border-radius: 0 0 50% 50%;
+    background: linear-gradient(#fff 35%, #e8e5e2);
+    box-shadow: 0 4px 5px rgba(110, 102, 91, 0.1);
+}
+
+.product-candle {
+    width: 41px;
+    height: 64px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #edb895, #f4c8aa);
+}
+
+.ritual-pagination {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ritual-pagination span {
+    width: 9px;
+    height: 9px;
+    border: 1px solid #aaa7a3;
+    border-radius: 50%;
+}
+
+.ritual-pagination .selected {
+    border-color: #ff7821;
+    background: #ff7821;
+}
+
+.fresh-picks-panel {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    padding: 18px 28px;
+    background: #ff8f45;
+    color: #fff;
+}
+
+.fresh-picks-panel h2 {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.fresh-orange {
+    position: absolute;
+    top: 56px;
+    left: 50%;
+    width: 200px;
+    height: 208px;
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse at 34% 30%, rgba(255, 245, 220, 0.7) 0 5%, transparent 15%),
+        radial-gradient(circle, rgba(219, 108, 24, 0.26) 1px, transparent 2px) 0 0 / 6px 6px,
+        radial-gradient(circle at 38% 30%, #ffb25c, #f27b1c 68%, #db6715);
+    box-shadow: 0 15px 20px rgba(171, 83, 24, 0.18), inset -9px -10px 18px rgba(177, 78, 4, 0.17);
+    transform: translateX(-50%);
+}
+
+.fresh-orange::before {
+    position: absolute;
+    top: -8px;
+    left: 48%;
+    width: 31px;
+    height: 18px;
+    border-radius: 100% 0 100% 0;
+    background: #75864b;
+    content: "";
+    transform: rotate(28deg);
+}
+
+.fresh-picks-arrows {
+    position: absolute;
+    bottom: 19px;
+    left: 27px;
+    display: flex;
+    gap: 9px;
+}
+
+.fresh-picks-arrow {
+    position: relative;
+    width: 27px;
+    height: 27px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+}
+
+.fresh-picks-arrow::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: #fff;
+    font-size: 13px;
+    line-height: 1;
+    transform: translate(-50%, -50%);
+}
+
+.fresh-picks-arrow.previous::after {
+    content: "\2190";
+}
+
+.fresh-picks-arrow.next {
+    background: #fff;
+}
+
+.fresh-picks-arrow.next::after {
+    color: #ff7821;
+    content: "\2192";
+}
+
 @media (max-width: 900px) {
     .site-header {
         flex-wrap: wrap;
@@ -537,6 +781,20 @@ body {
     .testimonial-quote {
         padding-right: 16px;
         padding-left: 20px;
+    }
+
+    .ritual-showcase {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .ritual-citrus-panel,
+    .ritual-details {
+        min-height: 300px;
+    }
+
+    .fresh-picks-panel {
+        grid-column: 1 / -1;
+        min-height: 300px;
     }
 }
 
@@ -626,5 +884,33 @@ body {
     .testimonial-controls button {
         width: 34px;
         height: 30px;
+    }
+
+    .ritual-showcase {
+        grid-template-columns: 1fr;
+    }
+
+    .ritual-citrus-panel,
+    .ritual-details,
+    .fresh-picks-panel {
+        min-height: 300px;
+    }
+
+    .fresh-picks-panel {
+        grid-column: auto;
+    }
+
+    .ritual-details {
+        padding: 30px 20px 20px;
+    }
+
+    .ritual-products {
+        gap: 28px;
+    }
+
+    .fresh-orange {
+        top: 53px;
+        width: 180px;
+        height: 190px;
     }
 }
