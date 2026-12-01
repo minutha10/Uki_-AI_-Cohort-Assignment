@@ -1870,3 +1870,41 @@ body {
         transform-origin: top right;
     }
 }
+
+.site-footer {
+    min-height: 52px;
+    padding: 14px clamp(20px, 3vw, 40px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #fff;
+    color: #aaa5a1;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+@media (max-width: 480px) {
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .site-footer-links {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
