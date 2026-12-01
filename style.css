@@ -1002,7 +1002,7 @@ body {
     grid-template-columns: minmax(0, 1fr) 56px;
     align-items: center;
     gap: 16px;
-    background: #e8e7e2;
+    background: #edf2f2;
 }
 
 .studio-product-card {
