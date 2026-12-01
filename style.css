@@ -742,6 +742,85 @@ body {
     content: "\2192";
 }
 
+.studio-promises {
+    padding: 44px clamp(24px, 4vw, 54px);
+    display: grid;
+    grid-template-columns: minmax(350px, 1.55fr) repeat(3, minmax(150px, 1fr));
+    align-items: center;
+    gap: 22px;
+    background: #fff;
+}
+
+.studio-promise-copy {
+    max-width: 430px;
+}
+
+.studio-promise-copy h2 {
+    margin: 0 0 15px;
+    color: #28231f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.studio-promise-copy h2 span {
+    color: #ff7821;
+}
+
+.studio-promise-copy > p {
+    margin: 0;
+    color: #8d8782;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.studio-promise-copy .studio-note {
+    margin-top: 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+}
+
+.studio-promise-card {
+    min-height: 151px;
+    padding: 24px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dfe3e4;
+    border-radius: 8px;
+    background: #fff;
+    text-align: center;
+}
+
+.studio-promise-featured {
+    border-color: #ff8f45;
+    box-shadow: 0 12px 30px rgba(255, 143, 69, 0.18);
+}
+
+.studio-promise-label {
+    color: #8d8782;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.studio-promise-card strong {
+    margin: 12px 0 8px;
+    color: #ff7821;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.studio-promise-detail {
+    color: #8d8782;
+    font-size: 13px;
+}
+
 @media (max-width: 900px) {
     .site-header {
         flex-wrap: wrap;
@@ -795,6 +874,15 @@ body {
     .fresh-picks-panel {
         grid-column: 1 / -1;
         min-height: 300px;
+    }
+
+    .studio-promises {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .studio-promise-copy {
+        grid-column: 1 / -1;
+        max-width: 520px;
     }
 }
 
@@ -912,5 +1000,29 @@ body {
         top: 53px;
         width: 180px;
         height: 190px;
+    }
+
+    .studio-promises {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 32px 16px;
+        gap: 14px;
+    }
+
+    .studio-promise-copy {
+        grid-column: 1 / -1;
+    }
+
+    .studio-promise-card {
+        min-height: 140px;
+        padding: 20px 8px;
+    }
+
+    .studio-promise-label {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .studio-promise-detail {
+        font-size: 12px;
     }
 }
