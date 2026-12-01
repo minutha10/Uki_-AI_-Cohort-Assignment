@@ -164,6 +164,7 @@ main {
 
 .collection-intro {
     margin: 0;
+    font-size: 12px;
 }
 
 .season-label {
@@ -214,6 +215,7 @@ main {
 
 .collection-description {
     margin: 20px 0 36px;
+    font-size: 12px;
 }
 
 .shop-button {
