@@ -56,6 +56,13 @@ body {
     align-items: center;
 }
 
+.primary-navigation a,
+.header-actions a,
+.brand,
+.shop-button {
+    text-decoration: none;
+}
+
 .primary-navigation {
     justify-content: center;
     gap: clamp(18px, 2.35vw, 33px);
@@ -63,8 +70,8 @@ body {
     margin-right: auto;
 }
 
-.primary-navigation span,
-.header-actions > span {
+.primary-navigation a,
+.header-actions > a {
     color: #77716d;
     font-size: 12px;
     letter-spacing: 1.8px;
@@ -73,7 +80,7 @@ body {
     white-space: nowrap;
 }
 
-.primary-navigation span.active {
+.primary-navigation a.active {
     color: #28231f;
 }
 

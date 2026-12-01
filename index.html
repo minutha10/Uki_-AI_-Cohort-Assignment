@@ -8,38 +8,38 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="brand" aria-label="Citra and Co.">
+        <a class="brand" href="#home" aria-label="Citra and Co.">
             <span class="brand-mark">C&amp;</span>
             <span class="brand-name">CITRA<br><span>&amp; CO.</span></span>
-        </div>
+        </a>
 
         <nav class="primary-navigation" aria-label="Main navigation">
-            <span class="active">Home</span>
-            <span>Shop</span>
-            <span>Collections</span>
-            <span>Journal</span>
-            <span>Studio</span>
-            <span>About</span>
-            <span>Contact</span>
+            <a class="active" href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#journal">Journal</a>
+            <a href="#studio">Studio</a>
+            <a href="#about">About</a>
+            <a href="mailto:hello@citraandco.com">Contact</a>
         </nav>
 
         <div class="header-actions">
-            <span>Sign in</span>
-            <span class="bag-link"><span class="bag-indicator"></span>Bag (2)</span>
+            <a id="signin" href="#signin">Sign in</a>
+            <a class="bag-link" id="bag" href="#bag"><span class="bag-indicator"></span>Bag (2)</a>
         </div>
     </header>
 
     <main>
-        <h1 class="page-title">
+        <h1 class="page-title" id="home">
             Sunlit objects &amp; elements
             <span>For calm homes</span>
         </h1>
 
-        <section class="collection-feature" aria-labelledby="collection-title">
+        <section class="collection-feature" id="shop" aria-labelledby="collection-title">
             <div class="collection-copy">
-                <p class="collection-intro">Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
-                <p class="season-label">New season · Autumn edit 2026</p>
-                <h2 id="collection-title">Our signature collection</h2>
+                <p class="collection-intro" id="about">Handmade ceramics, dried botanicals and warm citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
+                <p class="season-label" id="journal">New season · Autumn edit 2026</p>
+                <h2 id="collection-title"><span id="collections">Our signature collection</span></h2>
                 <div class="finish-options" aria-label="3 finishes">
                     <span class="finish-dot"></span>
                     <span class="finish-dot"></span>
@@ -47,7 +47,7 @@
                     <span class="finish-count">3 finishes</span>
                 </div>
                 <p class="collection-description">Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still life.</p>
-                <span class="shop-button">Shop now</span>
+                <a class="shop-button" id="studio" href="#collections">Shop now</a>
             </div>
 
             <div class="collection-art" aria-hidden="true">
