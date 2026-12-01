@@ -821,6 +821,333 @@ body {
     font-size: 13px;
 }
 
+.studio-product-feature {
+    min-height: 460px;
+    display: grid;
+    grid-template-columns: 55% 45%;
+    background: #fff;
+}
+
+.studio-product-art {
+    position: relative;
+    min-height: 460px;
+    overflow: hidden;
+    background: #edf2f2;
+}
+
+.product-badges {
+    position: absolute;
+    z-index: 3;
+    top: 18px;
+    right: 12%;
+    left: 8%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-badges span {
+    padding: 5px 10px;
+    background: #fff;
+    color: #8d8782;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.fruit-bowl-art {
+    position: absolute;
+    bottom: 76px;
+    left: 7%;
+    width: 238px;
+    height: 190px;
+}
+
+.display-orange,
+.loose-orange {
+    position: absolute;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 35% 30%, rgba(255, 246, 220, 0.8) 0 4%, transparent 14%),
+        radial-gradient(circle, rgba(220, 108, 24, 0.22) 1px, transparent 2px) 0 0 / 6px 6px,
+        radial-gradient(circle at 38% 30%, #ffb25c, #f27b1c 68%, #db6715);
+    box-shadow: 0 10px 18px rgb(250, 250, 250);
+}
+
+.display-orange::after,
+.loose-orange::after {
+    position: absolute;
+    top: -4px;
+    left: 46%;
+    width: 13px;
+    height: 8px;
+    border-radius: 100% 0 100% 0;
+    background: #75864b;
+    content: "";
+    transform: rotate(28deg);
+}
+
+.display-orange-one { bottom: 72px; left: 6px; }
+.display-orange-two { bottom: 103px; left: 44px; }
+.display-orange-three { bottom: 119px; left: 91px; }
+.display-orange-four { bottom: 98px; left: 140px; }
+.display-orange-five { bottom: 72px; left: 177px; }
+
+.display-bowl {
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 112px;
+    border-radius: 0 0 48% 48%;
+    background: linear-gradient(180deg, #fff 0%, #f6f4f2 72%, #e4e1de 100%);
+    clip-path: polygon(0 0, 100% 0, 94% 52%, 80% 82%, 60% 98%, 40% 98%, 20% 82%, 6% 52%);
+    filter: drop-shadow(0 16px 14px rgba(103, 95, 85, 0.16));
+}
+
+.display-bowl::before {
+    position: absolute;
+    top: -6px;
+    left: 0;
+    width: 100%;
+    height: 21px;
+    border-radius: 50%;
+    background: #fff;
+    content: "";
+}
+
+.loose-orange {
+    bottom: 74px;
+    left: 53%;
+    width: 62px;
+    height: 62px;
+}
+
+.studio-stems {
+    position: absolute;
+    right: 26%;
+    bottom: 112px;
+    width: 82px;
+    height: 158px;
+}
+
+.studio-stems > span {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    width: 7px;
+    height: 100px;
+    border-radius: 50%;
+    background: repeating-linear-gradient(0deg, #d2ad77 0 4px, #f4e5c7 4px 7px);
+}
+
+.studio-stems > span:nth-child(1) {
+    transform: translateX(-50%) rotate(-12deg);
+}
+
+.studio-stems > span:nth-child(2) {
+    height: 110px;
+    transform: translateX(-50%) rotate(9deg);
+}
+
+.studio-stems > span:nth-child(3) {
+    height: 96px;
+    transform: translateX(-50%) rotate(20deg);
+}
+
+.studio-stem-vase {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 72px;
+    border-radius: 0 0 9px 9px;
+    background: linear-gradient(90deg, #fff, #f4f2f0);
+    box-shadow: 0 13px 20px rgba(103, 95, 85, 0.12);
+}
+
+.studio-leaf-vase {
+    position: absolute;
+    right: 8%;
+    bottom: 74px;
+    width: 78px;
+    height: 65px;
+    border-radius: 50% 50% 12px 12px;
+    background: linear-gradient(180deg, #fff 0 28%, #eeeae6 100%);
+    box-shadow: 0 11px 16px rgba(103, 95, 85, 0.12);
+}
+
+.studio-leaf-vase span {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 14px;
+    height: 40px;
+    border-radius: 100% 0 100% 0;
+    background: #75864b;
+    transform-origin: bottom;
+}
+
+.studio-leaf-vase span:nth-child(1) { transform: translateX(-50%) rotate(-45deg); }
+.studio-leaf-vase span:nth-child(2) { transform: translateX(-50%) rotate(0); }
+.studio-leaf-vase span:nth-child(3) { transform: translateX(-50%) rotate(45deg); }
+
+.studio-product-details {
+    min-width: 0;
+    padding: 26px clamp(18px, 3.5vw, 48px) 26px 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 56px;
+    align-items: center;
+    gap: 16px;
+    background: #e8e7e2;
+}
+
+.studio-product-card {
+    min-width: 0;
+    min-height: 394px;
+    padding: 26px 28px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 18px 45px rgba(40, 35, 31, 0.12);
+}
+
+.studio-product-heading {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 12px;
+}
+
+.studio-product-label,
+.studio-product-rating {
+    color: #ff7821;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.studio-product-label {
+    justify-self: start;
+    padding: 7px 10px;
+    background: #fff;
+}
+
+.studio-product-heading h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: #28231f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.amber-vase-scene {
+    width: 126px;
+    height: 126px;
+    margin: 30px auto 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #fbd6ba;
+}
+
+.amber-bud-vase {
+    position: relative;
+    width: 54px;
+    height: 72px;
+    border-radius: 45% 45% 48% 48%;
+    background: linear-gradient(110deg, #dca674, #c7874e 58%, #b9773d);
+    box-shadow: 0 8px 12px rgba(130, 82, 43, 0.2);
+}
+
+.amber-bud-vase::before {
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    width: 18px;
+    height: 20px;
+    border-radius: 3px 3px 2px 2px;
+    background: #c98346;
+    content: "";
+    transform: translateX(-50%);
+}
+
+.amber-bud-vase::after {
+    position: absolute;
+    inset: 12px 9px;
+    border-right: 1px solid rgba(255, 255, 255, 0.952);
+    border-radius: 50%;
+    content: "";
+}
+
+.studio-product-description {
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.studio-product-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.studio-product-actions button {
+    min-height: 36px;
+    padding: 0 18px;
+    border: 0;
+    color: #ff7821;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.studio-details-button {
+    background: #ffe4d2;
+}
+
+.studio-add-button {
+    background: #ec8845;
+    color: #fff !important;
+}
+
+.vase-swatches {
+    min-height: 340px;
+    padding: 12px 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+    border: 1px solid #dfe3e4;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.vase-swatch {
+    width: 36px;
+    height: 36px;
+    display: block;
+    border-radius: 5px;
+}
+
+.vase-swatch-peach { background: #ffe4d2; }
+.vase-swatch-clay { background: #f3c9b5; }
+.vase-swatch-sage { background: #eaf0ef; }
+.vase-swatch-stone { background: #e8e7e2; }
+.vase-swatch-coral { background: #ffcaab; }
+
 @media (max-width: 900px) {
     .site-header {
         flex-wrap: wrap;
@@ -883,6 +1210,18 @@ body {
     .studio-promise-copy {
         grid-column: 1 / -1;
         max-width: 520px;
+    }
+
+    .studio-product-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .studio-product-art {
+        min-height: 390px;
+    }
+
+    .studio-product-details {
+        padding: 26px;
     }
 }
 
@@ -1024,5 +1363,48 @@ body {
 
     .studio-promise-detail {
         font-size: 12px;
+    }
+
+    .studio-product-art {
+        min-height: 340px;
+    }
+
+    .fruit-bowl-art {
+        left: 2%;
+        transform: scale(0.82);
+        transform-origin: bottom left;
+    }
+
+    .studio-stems {
+        right: 24%;
+        transform: scale(0.82);
+        transform-origin: bottom center;
+    }
+
+    .studio-product-details {
+        padding: 18px 12px;
+        grid-template-columns: minmax(0, 1fr) 48px;
+        gap: 10px;
+    }
+
+    .studio-product-card {
+        min-height: 370px;
+        padding: 22px 16px;
+    }
+
+    .vase-swatches {
+        min-height: 320px;
+        padding: 10px 6px;
+    }
+
+    .vase-swatch {
+        width: 30px;
+        height: 30px;
+    }
+
+    .studio-product-actions button {
+        padding: 0 10px;
+        font-size: 10px;
+        letter-spacing: 1px;
     }
 }
