@@ -1148,6 +1148,221 @@ body {
 .vase-swatch-stone { background: #e8e7e2; }
 .vase-swatch-coral { background: #ffcaab; }
 
+.journal-look {
+    min-height: 292px;
+    display: grid;
+    grid-template-columns: 36% 36% 28%;
+}
+
+.journal-intro {
+    padding: 36px 30px;
+    background: #ff8f45;
+    color: #fff;
+}
+
+.journal-intro h2 {
+    max-width: 360px;
+    margin: 0 0 18px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.journal-intro > p {
+    max-width: 410px;
+    margin: 0;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.journal-links {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.journal-links a {
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.journal-story {
+    padding: 24px 36px;
+    background: #fff;
+}
+
+.journal-meta {
+    margin: 0 0 14px;
+    color: #aaa5a1;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.journal-story h2 {
+    margin: 0 0 18px;
+    color: #28231f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.45;
+    text-transform: uppercase;
+}
+
+.journal-story h2 span {
+    color: #ff7821;
+}
+
+.journal-summary {
+    margin: 0 0 18px;
+    color: #8d8782;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.journal-story h3 {
+    margin: 0 0 8px;
+    color: #28231f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.journal-story ul {
+    margin: 0;
+    padding: 0;
+    color: #8d8782;
+    font-size: 14px;
+    line-height: 1.65;
+    list-style: none;
+}
+
+.journal-story li::before {
+    content: "— ";
+}
+
+.shop-look {
+    padding: 14px 28px 28px;
+    background: #edf2f2;
+}
+
+.shop-look > h2 {
+    margin: 0 0 18px;
+    color: #ff7821;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.shop-look-card {
+    padding: 18px;
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 10px 24px rgba(40, 35, 31, 0.08);
+}
+
+.shop-look-heading {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #8d8782;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.shop-look-heading strong {
+    padding: 4px 10px;
+    background: #ff7821;
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+.morning-set-art {
+    position: relative;
+    min-height: 110px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #f7f7f7;
+}
+
+.morning-candle {
+    position: absolute;
+    bottom: 12px;
+    left: 8%;
+    width: 28px;
+    height: 54px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #e4dfd9, #f1eeeb);
+    box-shadow: 0 7px 12px rgba(40, 35, 31, 0.12);
+}
+
+.morning-wick {
+    position: absolute;
+    bottom: 66px;
+    left: calc(8% + 13px);
+    width: 2px;
+    height: 27px;
+    background: #75864b;
+}
+
+.morning-orange {
+    position: absolute;
+    bottom: 12px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 34% 28%, rgba(255, 245, 220, 0.7) 0 5%, transparent 16%),
+        radial-gradient(circle, rgba(219, 108, 24, 0.2) 1px, transparent 2px) 0 0 / 6px 6px,
+        radial-gradient(circle at 38% 30%, #ffb25c, #f27b1c 68%, #db6715);
+}
+
+.morning-orange-large {
+    left: 44%;
+    width: 42px;
+    height: 42px;
+}
+
+.morning-orange-small {
+    left: 66%;
+    bottom: 15px;
+    width: 24px;
+    height: 24px;
+}
+
+.morning-orange-slice {
+    position: absolute;
+    right: 7%;
+    bottom: 12px;
+    width: 58px;
+    height: 58px;
+    border: 4px solid #ff8f35;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, #fff2dd 0 8%, transparent 9%),
+        repeating-conic-gradient(#fff2dd 0deg 3deg, #ff9a3e 3deg 30deg);
+    box-shadow: 0 8px 14px rgba(40, 35, 31, 0.12);
+}
+
 @media (max-width: 900px) {
     .site-header {
         flex-wrap: wrap;
@@ -1222,6 +1437,14 @@ body {
 
     .studio-product-details {
         padding: 26px;
+    }
+
+    .journal-look {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .shop-look {
+        grid-column: 1 / -1;
     }
 }
 
@@ -1406,5 +1629,19 @@ body {
         padding: 0 10px;
         font-size: 10px;
         letter-spacing: 1px;
+    }
+
+    .journal-look {
+        grid-template-columns: 1fr;
+    }
+
+    .journal-intro,
+    .journal-story,
+    .shop-look {
+        padding: 28px 20px;
+    }
+
+    .shop-look {
+        grid-column: auto;
     }
 }
