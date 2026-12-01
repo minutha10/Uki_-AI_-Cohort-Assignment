@@ -12,14 +12,13 @@ body {
 
 .site-page {
     min-height: calc(100vh - 40px);
-    border: 8px solid #e8e7e2;
     background: #fff;
     box-shadow: 0 12px 35px rgba(40, 35, 31, 0.1);
 }
 
 main {
     display: grid;
-    gap: 12px;
+    gap: 16px;
 }
 
 .site-header {
@@ -232,6 +231,8 @@ main {
 .collection-art {
     position: relative;
     min-height: 384px;
+    transform: scale(0.8);
+    transform-origin: center;
 }
 
 .collection-art::after {
@@ -526,6 +527,7 @@ main {
 
 .citrus-round {
     position: absolute;
+    scale: 0.8;
     width: 126px;
     aspect-ratio: 1;
     border: 5px solid #ff8f35;
@@ -557,6 +559,7 @@ main {
 
 .citrus-wedge {
     position: absolute;
+    scale: 0.8;
     top: 155px;
     left: 31%;
     width: 125px;
@@ -571,6 +574,7 @@ main {
 
 .ritual-ceramic {
     position: absolute;
+    scale: 0.8;
     bottom: 47px;
     left: 13%;
     width: 74px;
@@ -691,6 +695,7 @@ main {
 
 .fresh-orange {
     position: absolute;
+    scale: 0.8;
     top: 56px;
     left: 50%;
     width: 200px;
@@ -870,6 +875,7 @@ main {
 
 .fruit-bowl-art {
     position: absolute;
+    scale: 0.8;
     bottom: 76px;
     left: 7%;
     width: 238px;
@@ -933,6 +939,7 @@ main {
 }
 
 .loose-orange {
+    scale: 0.8;
     bottom: 74px;
     left: 53%;
     width: 62px;
@@ -941,6 +948,7 @@ main {
 
 .studio-stems {
     position: absolute;
+    scale: 0.8;
     right: 26%;
     bottom: 112px;
     width: 82px;
@@ -984,6 +992,7 @@ main {
 
 .studio-leaf-vase {
     position: absolute;
+    scale: 0.8;
     right: 8%;
     bottom: 74px;
     width: 78px;
@@ -1061,6 +1070,7 @@ main {
 }
 
 .amber-vase-scene {
+    scale: 0.8;
     width: 126px;
     height: 126px;
     margin: 30px auto 28px;
@@ -1317,6 +1327,13 @@ main {
     background: #f7f7f7;
 }
 
+.morning-candle,
+.morning-wick,
+.morning-orange,
+.morning-orange-slice {
+    scale: 0.8;
+}
+
 .morning-candle {
     position: absolute;
     bottom: 12px;
@@ -1514,6 +1531,7 @@ main {
 
 .letter-sprig {
     position: absolute;
+    scale: 0.8;
     top: 43px;
     right: 7%;
     width: 58px;
@@ -1668,7 +1686,6 @@ main {
 
     .site-page {
         min-height: calc(100vh - 50px);
-        border-width: 6px;
     }
 
     .site-header {
@@ -1893,9 +1910,15 @@ main {
     }
 }
 
+hr {
+    margin: 0 12px;
+    border: 0;
+    border-top: 1px solid #e8e7e2;
+}
+
 .site-footer {
     min-height: 52px;
-    margin-top: 20px;
+    margin-top: 0;
     padding: 14px clamp(20px, 3vw, 40px);
     display: flex;
     align-items: center;
