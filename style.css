@@ -470,7 +470,7 @@ main {
 .testimonial-quote p {
     max-width: 620px;
     margin: 0 auto 12px;
-    font-size: 14px;
+    font-size: 12px;
     line-height: 1.55;
     text-align: center;
 }
@@ -515,6 +515,7 @@ main {
 
 .ritual-showcase {
     min-height: 340px;
+    margin-top: 18px;
     display: grid;
     grid-template-columns: 32% 36% 32%;
 }
@@ -1784,7 +1785,7 @@ main {
     }
 
     .testimonial-quote p {
-        font-size: 12px;
+        font-size: 10px;
     }
 
     .testimonial-quote cite {
