@@ -63,8 +63,8 @@ body {
     margin-right: auto;
 }
 
-.primary-navigation a,
-.header-actions > a {
+.primary-navigation span,
+.header-actions > span {
     color: #77716d;
     font-size: 12px;
     letter-spacing: 1.8px;
@@ -73,7 +73,7 @@ body {
     white-space: nowrap;
 }
 
-.primary-navigation a.active {
+.primary-navigation span.active {
     color: #28231f;
 }
 
@@ -116,6 +116,278 @@ body {
     color: #ff7821;
 }
 
+.collection-feature {
+    min-height: 442px;
+    margin-top: 40px;
+    padding: 28px 40px 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    overflow: hidden;
+    background: #f0eeea;
+}
+
+.collection-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+}
+
+.collection-intro,
+.collection-description {
+    color: #77716d;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.collection-intro {
+    margin: 0;
+}
+
+.season-label {
+    margin: 16px 0 0;
+    color: #ff7821;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.collection-copy h2 {
+    margin: 48px 0 16px;
+    color: #28231f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.finish-options {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #8d8782;
+    font-size: 14px;
+}
+
+.finish-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ff7821;
+}
+
+.finish-dot:nth-child(2) {
+    background: #ffa663;
+}
+
+.finish-dot:nth-child(3) {
+    background: #f5c2a8;
+}
+
+.finish-count {
+    margin-left: 9px;
+}
+
+.collection-description {
+    margin: 20px 0 36px;
+}
+
+.shop-button {
+    min-width: 153px;
+    min-height: 46px;
+    padding: 0 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff7821;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.collection-art {
+    position: relative;
+    min-height: 384px;
+}
+
+.collection-art::after {
+    position: absolute;
+    right: -40px;
+    bottom: -30px;
+    left: -20px;
+    height: 90px;
+    background: rgba(255, 255, 255, 0.58);
+    content: "";
+}
+
+.white-vase {
+    position: absolute;
+    z-index: 1;
+    bottom: 10px;
+    left: 18%;
+    width: 165px;
+    height: 160px;
+    border-radius: 48% 48% 42% 42%;
+    background: radial-gradient(circle at 35% 31%, #fff 0, #f8f7f4 47%, #d8d6d1 100%);
+    box-shadow: 14px 14px 24px rgba(110, 102, 91, 0.18);
+}
+
+.botanical {
+    position: absolute;
+    z-index: 2;
+    bottom: 155px;
+    left: 19%;
+    width: 150px;
+    height: 185px;
+}
+
+.stem {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    height: 170px;
+    transform-origin: bottom;
+    background: #65794b;
+}
+
+.stem-one {
+    transform: rotate(-17deg);
+}
+
+.stem-two {
+    height: 178px;
+    transform: rotate(4deg);
+}
+
+.stem-three {
+    height: 150px;
+    transform: rotate(25deg);
+}
+
+.leaf {
+    position: absolute;
+    width: 17px;
+    height: 34px;
+    border-radius: 100% 0 100% 0;
+    background: #718855;
+}
+
+.leaf-one { top: 8px; left: 38px; transform: rotate(-44deg); }
+.leaf-two { top: 23px; left: 81px; transform: rotate(18deg); }
+.leaf-three { top: 56px; left: 15px; transform: rotate(-69deg); }
+.leaf-four { top: 65px; left: 104px; transform: rotate(45deg); }
+.leaf-five { top: 97px; left: 7px; transform: rotate(-74deg); }
+.leaf-six { top: 105px; left: 90px; transform: rotate(57deg); }
+.leaf-seven { top: 3px; left: 73px; transform: rotate(-22deg); }
+
+.shelf {
+    position: absolute;
+    z-index: 2;
+    right: 7%;
+    bottom: 82px;
+    width: 200px;
+    height: 14px;
+    border-radius: 3px;
+    background: #f1cbb2;
+    box-shadow: 0 6px 12px rgba(112, 90, 71, 0.13);
+}
+
+.peach-vase {
+    position: absolute;
+    z-index: 1;
+    right: 21%;
+    bottom: 96px;
+    width: 73px;
+    height: 116px;
+    border-radius: 12px 12px 13px 13px;
+    background: linear-gradient(90deg, #f5c0a3, #f8cbb1 48%, #efb391);
+}
+
+.peach-vase::before {
+    position: absolute;
+    top: -4px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    border-radius: 50%;
+    background: #eeb18f;
+    content: "";
+}
+
+.small-vase {
+    position: absolute;
+    z-index: 2;
+    right: 18%;
+    bottom: -8px;
+    width: 45px;
+    height: 64px;
+    border-radius: 45% 45% 10px 10px;
+    background: #f3bea3;
+}
+
+.small-vase::before {
+    position: absolute;
+    top: -4px;
+    width: 100%;
+    height: 12px;
+    border-radius: 50%;
+    background: #eeb18f;
+    content: "";
+}
+
+.orange {
+    position: absolute;
+    z-index: 2;
+    bottom: 4px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ffb15e, #f47b16 68%, #df640e);
+    box-shadow: inset -4px -5px 8px rgba(177, 78, 4, 0.16);
+}
+
+.orange-one {
+    right: 44%;
+}
+
+.orange-two {
+    right: 35%;
+    bottom: 10px;
+}
+
+.orange-small {
+    bottom: 6px;
+    left: 7%;
+    width: 27px;
+    height: 27px;
+}
+
+.orange-slice {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 40px;
+    width: 90px;
+    height: 38px;
+    border-radius: 0 0 90px 90px;
+    background: repeating-conic-gradient(from 270deg at 50% 0, #fff2d6 0deg 2deg, transparent 2deg 18deg), #ff871b;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform: rotate(-9deg);
+}
+
+.orange-slice::after {
+    position: absolute;
+    inset: 5px 7px 0;
+    border-bottom: 3px solid #ffc06d;
+    border-radius: 0 0 80px 80px;
+    content: "";
+}
+
 @media (max-width: 900px) {
     .site-header {
         flex-wrap: wrap;
@@ -133,6 +405,14 @@ body {
 
     .page-title {
         margin: 48px 24px 0;
+    }
+
+    .collection-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-art {
+        min-height: 330px;
     }
 }
 
@@ -155,7 +435,7 @@ body {
         gap: 10px;
     }
 
-    .header-actions > a {
+    .header-actions > span {
         font-size: 10px;
         letter-spacing: 1px;
     }
@@ -174,5 +454,15 @@ body {
     .page-title {
         margin: 40px 16px 0;
         letter-spacing: 1.5px;
+    }
+
+    .collection-feature {
+        margin-top: 32px;
+        padding: 24px 16px 28px;
+    }
+
+    .collection-copy h2 {
+        margin-top: 38px;
+        font-size: 20px;
     }
 }
