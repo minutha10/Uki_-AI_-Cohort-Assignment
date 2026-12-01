@@ -474,11 +474,6 @@ main {
     text-align: center;
 }
 
-.testimonial-quote-final-line {
-    display: block;
-    text-align: right;
-}
-
 .testimonial-quote cite {
     font-size: 12px;
     font-style: normal;
@@ -1171,6 +1166,33 @@ main {
 .vase-swatch-stone { background: #e8e7e2; }
 .vase-swatch-coral { background: #ffcaab; }
 
+@media (min-width: 901px) and (max-width: 1100px) {
+    .site-header {
+        gap: 16px;
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .primary-navigation {
+        gap: clamp(10px, 1.4vw, 16px);
+    }
+
+    .primary-navigation a,
+    .header-actions > a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .bag-link {
+        padding: 0 10px;
+        gap: 7px;
+    }
+}
+
 .journal-look {
     min-height: 292px;
     display: grid;
@@ -1703,10 +1725,13 @@ main {
     }
 
     .header-actions {
+        order: 2;
+        width: 100%;
         gap: 10px;
+        justify-content: flex-end;
     }
 
-    .header-actions > span {
+    .header-actions > a {
         font-size: 10px;
         letter-spacing: 1px;
     }
