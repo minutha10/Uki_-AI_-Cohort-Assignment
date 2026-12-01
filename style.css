@@ -4,9 +4,22 @@
 
 body {
     margin: 0;
-    background: #fff;
+    padding: 20px;
+    background: #e8e7e2;
     color: #28231f;
     font-family: Arial, sans-serif;
+}
+
+.site-page {
+    min-height: calc(100vh - 40px);
+    border: 8px solid #e8e7e2;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(40, 35, 31, 0.1);
+}
+
+main {
+    display: grid;
+    gap: 12px;
 }
 
 .site-header {
@@ -125,7 +138,7 @@ body {
 
 .collection-feature {
     min-height: 442px;
-    margin-top: 40px;
+    margin-top: 0;
     padding: 28px 40px 30px;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1649,6 +1662,15 @@ body {
 }
 
 @media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+
+    .site-page {
+        min-height: calc(100vh - 50px);
+        border-width: 6px;
+    }
+
     .site-header {
         gap: 16px;
         padding: 14px 16px;
@@ -1689,7 +1711,7 @@ body {
     }
 
     .collection-feature {
-        margin-top: 32px;
+        margin-top: 50px;
         padding: 24px 16px 28px;
     }
 
@@ -1873,6 +1895,7 @@ body {
 
 .site-footer {
     min-height: 52px;
+    margin-top: 20px;
     padding: 14px clamp(20px, 3vw, 40px);
     display: flex;
     align-items: center;
