@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    padding: 40px;
+    padding: clamp(12px, 3vw, 40px);
     background: #e8e7e2;
     color: #28231f;
     font-family: Arial, sans-serif;
@@ -1715,9 +1715,61 @@ main {
     }
 }
 
+@media (max-width: 600px) {
+    .collection-intro br,
+    .collection-description br {
+        display: none;
+    }
+
+    .testimonial-strip {
+        grid-template-columns: minmax(0, 1fr) auto;
+    }
+
+    .community-stats {
+        grid-column: 1 / -1;
+        min-height: 110px;
+        justify-content: space-around;
+    }
+
+    .ritual-showcase {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .ritual-citrus-panel,
+    .ritual-details,
+    .fresh-picks-panel {
+        min-height: 300px;
+    }
+
+    .fresh-picks-panel {
+        grid-column: auto;
+    }
+
+    .ritual-products {
+        gap: clamp(12px, 4vw, 28px);
+    }
+
+    .studio-promises {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .journal-look,
+    .studio-contact-newsletter {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .shop-look {
+        grid-column: auto;
+    }
+
+    .studio-newsletter {
+        margin: 0 16px 22px;
+    }
+}
+
 @media (max-width: 480px) {
     body {
-        padding: 40px;
+        padding: 12px;
     }
 
     .site-page {
@@ -1767,7 +1819,7 @@ main {
     }
 
     .collection-feature {
-        margin-top: 50px;
+        margin-top: 0;
         padding: 24px 16px 28px;
     }
 
@@ -1833,7 +1885,7 @@ main {
     }
 
     .ritual-products {
-        gap: 28px;
+        gap: clamp(12px, 4vw, 20px);
     }
 
     .fresh-orange {
