@@ -1637,7 +1637,12 @@ main {
         width: 100%;
         justify-content: flex-start;
         overflow-x: auto;
+        scrollbar-width: none;
         padding-bottom: 4px;
+    }
+
+    .primary-navigation::-webkit-scrollbar {
+        display: none;
     }
 
     .page-title {
@@ -1649,7 +1654,10 @@ main {
     }
 
     .collection-art {
+        width: 100%;
+        max-width: 620px;
         min-height: 330px;
+        justify-self: center;
     }
 
     .testimonial-strip {
@@ -1716,9 +1724,48 @@ main {
     .studio-newsletter {
         margin-right: 20px;
     }
+
+    .journal-story,
+    .journal-intro,
+    .shop-look,
+    .studio-visit,
+    .studio-newsletter {
+        min-width: 0;
+    }
 }
 
 @media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .site-page {
+        border-width: 3px;
+    }
+
+    .page-title {
+        font-size: clamp(28px, 9vw, 36px);
+    }
+
+    .collection-feature {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .collection-art {
+        min-height: 320px;
+        transform: scale(0.9);
+        transform-origin: bottom center;
+    }
+
+    .community-stat strong {
+        font-size: 22px;
+    }
+
+    .testimonial-quote-final-line {
+        text-align: left;
+    }
+
     .collection-intro br,
     .collection-description br {
         display: none;
